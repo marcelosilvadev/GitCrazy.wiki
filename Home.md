@@ -1,5 +1,5 @@
 ## Hello Word ! 
-Olá pessoal, sejam bem vindos a essa _wiki_ que irá explicar passo a passo como desenvolver um super app utilizando _**Flutter**_.
+Olá pessoal, sejam bem vindos a essa _wiki_ que irá explicar passo a passo como desenvolver um super app com _**Flutter**_.
 
 ## Sobre o Projeto
 Nessa _wiki_ iremos fazer um aplicativo que irá consumir APIs do Github, listando os usuários correspondentes a busca e seus respectivos repositórios, podendo abri-los diretamente no navegador com a apenas um clique. O objetivo não é fazer um aplicativo complexo e muito grande, e sim um com bastante conteúdo que está presente no dia a dia dos desenvolvedores de software.
