@@ -1,4 +1,4 @@
-## Intalação
+## Instalação
 Para que você possa desenvolver em Flutter, aconselho que utilize o Android Studio, pois ele facilita muito no desenvolvimento de seus projetos. Para isso primeiro instale o android studio acessando este **[link](https://www.androidpro.com.br/blog/android-studio/android-studio-configurando-ambiente/)** e seguindo o passo a passo.
 
 ## Configuração do Android Studio
