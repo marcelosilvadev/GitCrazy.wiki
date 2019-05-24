@@ -6,3 +6,31 @@ Primeiramente iremos importar o `material.dart` que é o cara que permitirá a u
 
 &nbsp;
 ![](https://i.ibb.co/hR4VWp6/5.png)
+
+&nbsp;
+Em seguida iremos criar nossa AppBar que é a parte de cima da tela, junto com o nome da tela.
+![](https://i.ibb.co/Db3C6Nk/6.png)
+
+&nbsp;
+Para que possamos testar nosso app, é preciso que link a tela _Home_ com a nossa classe _main.dart_, e assim quando o app iniciar ele chamar nossa tela.
+
+&nbsp;
+![](https://i.ibb.co/bH7TTJ3/7.png)
+
+&nbsp;
+### Resultado Esperado
+
+![](https://i.ibb.co/bKSfNDq/8.jpg)
+
+&nbsp;
+## TextField
+Agora iremos criar um _TextField_ para que possamos pesquisar os nosos usuários do Git.
+![](https://i.ibb.co/fqrZZjT/9.png)
+### Resultado Esperado
+![](https://i.ibb.co/HGhr5HK/10.jpg)
+
+## GridView.builder & Card
+Neste tópico iremos começar a criara nossos _cards_ que serão onde mostrará cada usuário dentro de uma _Grid_.
+![](https://i.ibb.co/nmXLMNd/11.png)
+### Resultado Esperado
+![](https://i.ibb.co/749t437/12.jpg)
