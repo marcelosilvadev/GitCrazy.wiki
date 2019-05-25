@@ -1,14 +1,14 @@
 ## pubspec.yml
-Neste arquivo de seu projeto é onde você informara as libs que serão utilizados durante seu desenvolvimento. Para esse projeto iremos estar utilizando duas libs:
+Neste arquivo de seu projeto é onde você informara as bibliotecas que serão utilizados durante seu desenvolvimento. Para esse projeto iremos estar utilizando duas bibliotecas:
 * `http: ^0.12.0`          [Lib responsavel por  fazer requisiçoes HTTP](https://pub.dev/packages/http);
 * `url_launcher: ^5.0.2`   [Lib responsavel por abrir links no navegador](https://pub.dev/packages/url_launcher); 
 
 &nbsp;
-Todas essas libs estão disponíveis no [pub.dev](https://pub.dev/) com a sua documentação de instalação e utilização.
-Após a importação, clique em **_Packages Get_** para importar todas as _libs_ inseridas.
+Todas essas bibliotecas estão disponíveis no [pub.dev](https://pub.dev/) com a sua documentação de instalação e utilização.
+Após a importação, clique em **_Packages Get_** para importar todas as biblioteca sinseridas.
 
 &nbsp;
-Obs: Se atente em coloca as libs dentro de **_dependencies:_** e se está identado corretamente, pois isso pode causar erros na hora da importação.
+Obs: Se atente em coloca as bibliotecas dentro de **_dependencies:_** e se está identado corretamente, pois isso pode causar erros na hora da importação.
 ![](https://i.ibb.co/WpRRn1f/2.png)
 
 ## lib/main.dart
